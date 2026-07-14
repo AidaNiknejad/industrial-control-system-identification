@@ -1,0 +1,22 @@
+%% Control Course Project Part#9
+close all
+clear
+clc
+DATA=sim('part9')
+figure(1)
+subplot 211
+plot(t,U,'b')
+xlabel('Time(s)')
+ylabel('input')
+subplot 212
+plot(t,Y,'r')
+xlabel('Time(s)')
+ylabel('output')
+
+%%
+DATA=sim('part9')
+Input=U;
+Output=Y;
+ident
+
+%%
